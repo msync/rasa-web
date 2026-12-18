@@ -1,0 +1,15 @@
+(ns rasa.io)
+
+(defn read-bytes
+  "Reads one admitted finite byte value."
+  ([locator]
+   (host/call :rasa.io/read-bytes locator))
+  ([locator opts]
+   (host/call :rasa.io/read-bytes locator opts)))
+
+(defn write-bytes
+  "Writes one admitted finite byte value and returns its byte count."
+  ([locator bytes]
+   (host/call :rasa.io/write-bytes locator bytes))
+  ([locator bytes opts]
+   (host/call :rasa.io/write-bytes locator bytes opts)))

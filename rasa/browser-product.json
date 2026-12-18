@@ -1,0 +1,533 @@
+{
+  "schema": "rasa.browser-product.v2",
+  "product": {
+    "id": "rasa.browser",
+    "version": "0.2.0"
+  },
+  "api": {
+    "version": "rasa.browser-api.v2",
+    "module": "./api/index.js",
+    "types": "./api/index.d.ts"
+  },
+  "source": {
+    "schema": "rasa.source-inventory.v0",
+    "id": "sha256:3003b58321e0fe0765ab88827e393f7aaca3f54cacd16e308075fd925f9a6a10",
+    "manifest": "./source/source-inventory.json",
+    "root": "./source/"
+  },
+  "runtimeVariants": [
+    {
+      "id": "capability-jspi",
+      "priority": 20,
+      "component": {
+        "world": "rasa:runtime/session@0.1.0",
+        "contentId": "sha256:d7b5320b916f74713f18b3cfd04ebd634bc036e393dc74933c41ed966cd49c40",
+        "sourceBytes": 7090264
+      },
+      "projection": {
+        "schema": "rasa.browser-component-projection.v0",
+        "profile": "jco-1.24.5-async-instantiation-jspi-host-exports-v4",
+        "manifest": "./runtime/capability-jspi/browser-projection.json"
+      },
+      "requirements": {
+        "webAssembly": true,
+        "webCrypto": true,
+        "esm": true,
+        "jspi": true,
+        "imports": [
+          "rasa:runtime/host@0.1.0",
+          "rasa:runtime/io@0.1.0",
+          "rasa:runtime/source-loader@0.1.0"
+        ],
+        "memory": {
+          "addressBits": 32,
+          "shared": false
+        },
+        "wasmFeatures": [
+          {
+            "name": "bulk-memory",
+            "probe": "./runtime/probes/bulk-memory.wasm"
+          },
+          {
+            "name": "function-references",
+            "probe": "./runtime/probes/function-references.wasm"
+          },
+          {
+            "name": "gc",
+            "probe": "./runtime/probes/gc.wasm"
+          },
+          {
+            "name": "memory64",
+            "probe": "./runtime/probes/memory64.wasm"
+          },
+          {
+            "name": "multi-memory",
+            "probe": "./runtime/probes/multi-memory.wasm"
+          },
+          {
+            "name": "reference-types",
+            "probe": "./runtime/probes/reference-types.wasm"
+          },
+          {
+            "name": "saturating-float-to-int",
+            "probe": "./runtime/probes/saturating-float-to-int.wasm"
+          },
+          {
+            "name": "sign-extension",
+            "probe": "./runtime/probes/sign-extension.wasm"
+          },
+          {
+            "name": "tail-call",
+            "probe": "./runtime/probes/tail-call.wasm"
+          }
+        ]
+      },
+      "provides": {
+        "capabilities": [
+          "provider-call",
+          "runner-source-loader"
+        ]
+      }
+    },
+    {
+      "id": "pure",
+      "priority": 10,
+      "component": {
+        "world": "rasa:runtime/session@0.1.0",
+        "contentId": "sha256:5a79b7c829fe2723b60012d083edc86577dfa9c5567c62af8612336d948c2d4b",
+        "sourceBytes": 6962166
+      },
+      "projection": {
+        "schema": "rasa.browser-component-projection.v0",
+        "profile": "jco-1.24.5-async-instantiation-sync-component-v1",
+        "manifest": "./runtime/pure/browser-projection.json"
+      },
+      "requirements": {
+        "webAssembly": true,
+        "webCrypto": true,
+        "esm": true,
+        "jspi": false,
+        "imports": [],
+        "memory": {
+          "addressBits": 32,
+          "shared": false
+        },
+        "wasmFeatures": [
+          {
+            "name": "bulk-memory",
+            "probe": "./runtime/probes/bulk-memory.wasm"
+          },
+          {
+            "name": "function-references",
+            "probe": "./runtime/probes/function-references.wasm"
+          },
+          {
+            "name": "gc",
+            "probe": "./runtime/probes/gc.wasm"
+          },
+          {
+            "name": "memory64",
+            "probe": "./runtime/probes/memory64.wasm"
+          },
+          {
+            "name": "multi-memory",
+            "probe": "./runtime/probes/multi-memory.wasm"
+          },
+          {
+            "name": "reference-types",
+            "probe": "./runtime/probes/reference-types.wasm"
+          },
+          {
+            "name": "saturating-float-to-int",
+            "probe": "./runtime/probes/saturating-float-to-int.wasm"
+          },
+          {
+            "name": "sign-extension",
+            "probe": "./runtime/probes/sign-extension.wasm"
+          },
+          {
+            "name": "tail-call",
+            "probe": "./runtime/probes/tail-call.wasm"
+          }
+        ]
+      },
+      "provides": {
+        "capabilities": []
+      }
+    }
+  ],
+  "packageSchema": "rasa.package/v1",
+  "build": {
+    "producer": "rasa-web/browser-product-v2",
+    "sourceRevision": "62b2eaea1bd2e3c149a734e9a5232c32e88b0ceb",
+    "sourceState": "dirty"
+  },
+  "inventory": [
+    {
+      "path": "api/advanced.js",
+      "kind": "public-api",
+      "bytes": 171,
+      "sha256": "6c4347907da15de9f716508b61fa69af16c22ce5ec085947222362e15025f243"
+    },
+    {
+      "path": "api/capability.js",
+      "kind": "public-api",
+      "bytes": 7153,
+      "sha256": "d5fdd088b3e7d4f07229077ff4439cd3eaa97abf969a4bfa8f83042fdba84988"
+    },
+    {
+      "path": "api/compiled.js",
+      "kind": "public-api",
+      "bytes": 7459,
+      "sha256": "7aa52133ab7634e5beec05676a276f946fb82fb527602c68d2f3c46b5f8de209"
+    },
+    {
+      "path": "api/contract.js",
+      "kind": "public-api",
+      "bytes": 13777,
+      "sha256": "fcbfbd805af6f17a5bb31b8da7ce38151398024085cb12e1b9caa62d0358eb9c"
+    },
+    {
+      "path": "api/data.js",
+      "kind": "public-api",
+      "bytes": 4980,
+      "sha256": "345d2ff04d8db6c21e7f3d3256fbae7643b4f2423e97ee9122151078fd65e66b"
+    },
+    {
+      "path": "api/distribution.js",
+      "kind": "public-api",
+      "bytes": 13186,
+      "sha256": "6dc43fd4270c52ec8e391f4ed2ad157a0e3b162cf5e97965a1cd182e8e1fbc0b"
+    },
+    {
+      "path": "api/index.d.ts",
+      "kind": "public-api-types",
+      "bytes": 7093,
+      "sha256": "98c2f49740490f80e573467f97ae6a976c2cbdc48345b4d25b569d7d3a1dfffa"
+    },
+    {
+      "path": "api/index.js",
+      "kind": "public-api",
+      "bytes": 248,
+      "sha256": "87ab8646ace521bd5a8237796dba143a87ea7cb779c141acc10cf1198814c6f9"
+    },
+    {
+      "path": "api/internal/installed-code.js",
+      "kind": "runtime-api-support",
+      "bytes": 8362,
+      "sha256": "bb71181f71ad3a5781a3ac5ffef260b9ffadd3aae3f3f63789753487b3fad04c"
+    },
+    {
+      "path": "api/module.js",
+      "kind": "public-api",
+      "bytes": 851,
+      "sha256": "49bacf00c8b051a9eb42a3448549c083e7184d62046d2d26034e9e1e7e411753"
+    },
+    {
+      "path": "api/product.js",
+      "kind": "public-api",
+      "bytes": 11312,
+      "sha256": "30bdf2d4550c1c1af72c98bea68939c225520152900f6823f3f57b5d06af9836"
+    },
+    {
+      "path": "api/provider-wire/index.js",
+      "kind": "public-api",
+      "bytes": 261,
+      "sha256": "76f15cc70125e4ec5f7be235834d5f5a5507744fb4b338a31e89d373885e1401"
+    },
+    {
+      "path": "api/provider-wire/read.js",
+      "kind": "public-api",
+      "bytes": 5144,
+      "sha256": "a90b87b0b70b7ad04a472c8c5de1ad1e9500d5ffd52d6e8266b95412de07ac88"
+    },
+    {
+      "path": "api/provider-wire/schema.js",
+      "kind": "public-api",
+      "bytes": 3684,
+      "sha256": "aa2072ab1bf10f3a38114771b6d3ccaebc0f58bd78fe6cce3ebe975d827f6fe3"
+    },
+    {
+      "path": "api/provider-wire/write.js",
+      "kind": "public-api",
+      "bytes": 6955,
+      "sha256": "85dc3b619d17fec3928ebbb563cf913d5626d205226364e10e0bfc1bd2e3526b"
+    },
+    {
+      "path": "api/run.js",
+      "kind": "public-api",
+      "bytes": 2997,
+      "sha256": "c9b79ea24362a090b7312d1192f68f93d29753a62b2a44cadca8999d846103fd"
+    },
+    {
+      "path": "api/runtime.js",
+      "kind": "public-api",
+      "bytes": 17502,
+      "sha256": "d11201bee2a00e4f1042c28e5d3cbf80aac311d2927b7bcb7dc7bba995e1c9dc"
+    },
+    {
+      "path": "api/source-inventory.js",
+      "kind": "public-api",
+      "bytes": 5774,
+      "sha256": "1b130fbdf0d48f9d25bd037caa5e8ecafe95a7c20baff9e22b9e96602172d586"
+    },
+    {
+      "path": "api/system-interfaces.js",
+      "kind": "public-api",
+      "bytes": 335,
+      "sha256": "1cb34e8b170afa59fe0351102cb1607b63bb7007c2eeb8995226c1b14b27bf60"
+    },
+    {
+      "path": "package.json",
+      "kind": "npm-package-manifest",
+      "bytes": 580,
+      "sha256": "263c3d7069565886cae6e71b003b101a37d78d84bf33073d2ccda328b153b92d"
+    },
+    {
+      "path": "runtime/capability-jspi/browser-projection.json",
+      "kind": "component-projection-manifest",
+      "bytes": 898,
+      "sha256": "69be535d51096421d6619d70f8fc8f5ea5ce215cd502a74cc4a5dfd7fbf57b3c"
+    },
+    {
+      "path": "runtime/capability-jspi/guest-runtime.core.wasm",
+      "kind": "component-projection-module",
+      "bytes": 7071726,
+      "sha256": "6cdba067530917fa4cc14b2531df327ce994630f99e7bd2ca22d5c26a6a7b75e"
+    },
+    {
+      "path": "runtime/capability-jspi/guest-runtime.core2.wasm",
+      "kind": "component-projection-module",
+      "bytes": 269,
+      "sha256": "a1c9d47254e5412d4c8292a8216d7da56f2fede75a5f37ee0a4f441b7b246a04"
+    },
+    {
+      "path": "runtime/capability-jspi/guest-runtime.core3.wasm",
+      "kind": "component-projection-module",
+      "bytes": 341,
+      "sha256": "b5efc2c12927f58305da20bbe377feeca4bdf3c9050713600cf23eba62e76c7b"
+    },
+    {
+      "path": "runtime/capability-jspi/guest-runtime.core4.wasm",
+      "kind": "component-projection-module",
+      "bytes": 203,
+      "sha256": "122b111061b29237a6a5243b106585997922b75f4d742a07f7587a3a8f2765f6"
+    },
+    {
+      "path": "runtime/capability-jspi/guest-runtime.d.ts",
+      "kind": "component-projection-binding",
+      "bytes": 2139,
+      "sha256": "5f2d91b3aeaa50fa43f31b6335b78966a9a12b3db6aa736816aaf13e69543980"
+    },
+    {
+      "path": "runtime/capability-jspi/guest-runtime.js",
+      "kind": "component-projection-binding",
+      "bytes": 284428,
+      "sha256": "70f438e72ec2924364ace93a3f9c19ad17b1e7f47b92d156e900a8d80813d06c"
+    },
+    {
+      "path": "runtime/capability-jspi/interfaces/rasa-runtime-host.d.ts",
+      "kind": "component-projection-binding",
+      "bytes": 105,
+      "sha256": "845d773d506938a598e4baddd317a52ff1d32740d1318514491f8d7cfc577c72"
+    },
+    {
+      "path": "runtime/capability-jspi/interfaces/rasa-runtime-io.d.ts",
+      "kind": "component-projection-binding",
+      "bytes": 1597,
+      "sha256": "852c6e5ac9f2af1857c0a5c33ef1b8dce28c6499651c8e9ed589ba3f1479f738"
+    },
+    {
+      "path": "runtime/capability-jspi/interfaces/rasa-runtime-session.d.ts",
+      "kind": "component-projection-binding",
+      "bytes": 6345,
+      "sha256": "06a1c1c05d447751a16aaf3380a4241f8cd64999f6c610d401bada6e5de7c8d9"
+    },
+    {
+      "path": "runtime/capability-jspi/interfaces/rasa-runtime-source-loader.d.ts",
+      "kind": "component-projection-binding",
+      "bytes": 317,
+      "sha256": "da1c8aad36413deaef677e29c0effe91797e85983a1da5ebb2bf4642ecd1cf84"
+    },
+    {
+      "path": "runtime/probes/bulk-memory.wasm",
+      "kind": "wasm-feature-probe",
+      "bytes": 79,
+      "sha256": "ff8f7f080a17a618bafcadf429bd0bf539b9b2cec1e0e992c6a8dba9b3f629f2"
+    },
+    {
+      "path": "runtime/probes/function-references.wasm",
+      "kind": "wasm-feature-probe",
+      "bytes": 93,
+      "sha256": "e626278fa9f83ea5f90aac0ce1cc0fdcd1e9fc6eadbafec921eea6723bd96bae"
+    },
+    {
+      "path": "runtime/probes/gc.wasm",
+      "kind": "wasm-feature-probe",
+      "bytes": 65,
+      "sha256": "14e219bb9edb2ab980b2cb01b37efeaede8b5a3fad4b5590dd919f5c2194aa1f"
+    },
+    {
+      "path": "runtime/probes/memory64.wasm",
+      "kind": "wasm-feature-probe",
+      "bytes": 43,
+      "sha256": "3c248fced184903d0e0ff54ab9319a290f222e22fa6f9cf00ade28b26e7d0bce"
+    },
+    {
+      "path": "runtime/probes/multi-memory.wasm",
+      "kind": "wasm-feature-probe",
+      "bytes": 45,
+      "sha256": "24649908d981902a27723148435a888e39c2abc5db156bd1e359958d4a40567f"
+    },
+    {
+      "path": "runtime/probes/reference-types.wasm",
+      "kind": "wasm-feature-probe",
+      "bytes": 39,
+      "sha256": "4dbad83b0f67dfbd8ee087b548bb28077168b430feeb7485011c041377bae39b"
+    },
+    {
+      "path": "runtime/probes/saturating-float-to-int.wasm",
+      "kind": "wasm-feature-probe",
+      "bytes": 41,
+      "sha256": "08b1106a28de5a52bdad530a6519cc437da4b816bcc1d4f51f272c2b466c85a2"
+    },
+    {
+      "path": "runtime/probes/sign-extension.wasm",
+      "kind": "wasm-feature-probe",
+      "bytes": 40,
+      "sha256": "72d12e179f499996b15ba24b8f09171b3afedccd117be61f6ab668d0e3d2fe90"
+    },
+    {
+      "path": "runtime/probes/tail-call.wasm",
+      "kind": "wasm-feature-probe",
+      "bytes": 71,
+      "sha256": "94852a15c99c025e34bbea0526e1bb39814045807a4a1461d6f13180efa83f1c"
+    },
+    {
+      "path": "runtime/pure/browser-projection.json",
+      "kind": "component-projection-manifest",
+      "bytes": 896,
+      "sha256": "389f36387fca7453537bd52376a780b21c4c9697b89b03158631c4cb31aeee8b"
+    },
+    {
+      "path": "runtime/pure/guest-runtime.core.wasm",
+      "kind": "component-projection-module",
+      "bytes": 6946164,
+      "sha256": "ca5ab1c4fd6dd8b139a3454dcee8d6a52ec2290b61b11b4cf1412ffb7c384754"
+    },
+    {
+      "path": "runtime/pure/guest-runtime.core2.wasm",
+      "kind": "component-projection-module",
+      "bytes": 269,
+      "sha256": "a1c9d47254e5412d4c8292a8216d7da56f2fede75a5f37ee0a4f441b7b246a04"
+    },
+    {
+      "path": "runtime/pure/guest-runtime.core3.wasm",
+      "kind": "component-projection-module",
+      "bytes": 202,
+      "sha256": "d3b818c9ab17a53fb4105dfb6dfdd68c63ea2f24bb607f039bacd2e962e0ef74"
+    },
+    {
+      "path": "runtime/pure/guest-runtime.core4.wasm",
+      "kind": "component-projection-module",
+      "bytes": 142,
+      "sha256": "9abff55515755f4324fa3a3e72b0eda095c442c06e5683dbe218577d5630ec74"
+    },
+    {
+      "path": "runtime/pure/guest-runtime.d.ts",
+      "kind": "component-projection-binding",
+      "bytes": 1641,
+      "sha256": "e3ee89656fad45a425794931696557d6e17a8bcd1d8bc39fc8c47cc6e9215231"
+    },
+    {
+      "path": "runtime/pure/guest-runtime.js",
+      "kind": "component-projection-binding",
+      "bytes": 207735,
+      "sha256": "4084936838a506954f1192a7f0822346e3dc9af1e01f3ff29606424b6df02e55"
+    },
+    {
+      "path": "runtime/pure/interfaces/rasa-runtime-session.d.ts",
+      "kind": "component-projection-binding",
+      "bytes": 6345,
+      "sha256": "06a1c1c05d447751a16aaf3380a4241f8cd64999f6c610d401bada6e5de7c8d9"
+    },
+    {
+      "path": "source/rasa/array.ras",
+      "kind": "source",
+      "bytes": 1061,
+      "sha256": "b114df557f83ce4c86a1587c31bfeef1deedb502598b27f573aa5ca1e4432f76"
+    },
+    {
+      "path": "source/rasa/core.ras",
+      "kind": "source",
+      "bytes": 24182,
+      "sha256": "2d4b6bf04b61b6bfd92e459ffcc9a7c16105adbe630b14e8d50331db56c28085"
+    },
+    {
+      "path": "source/rasa/edn.ras",
+      "kind": "source",
+      "bytes": 275,
+      "sha256": "477302c4bc6e0b1ca8d9f6c97d18e7d761f2049d011c56e953490478c57aa5ae"
+    },
+    {
+      "path": "source/rasa/io.ras",
+      "kind": "source",
+      "bytes": 438,
+      "sha256": "0946f8f0e70c839ba47070d6978780f92efe40c9a614a0dbe9df5bee41fe3a28"
+    },
+    {
+      "path": "source/rasa/json.ras",
+      "kind": "source",
+      "bytes": 309,
+      "sha256": "a928049ca7071f4fc2760c725b7ac4a559cea089b31c8555454c49122543ba8d"
+    },
+    {
+      "path": "source/rasa/math.ras",
+      "kind": "source",
+      "bytes": 1136,
+      "sha256": "30e48f81c1c2beee251d4862b1686b946cd1d2e27f9bd48750c67c4986312c4a"
+    },
+    {
+      "path": "source/rasa/process.ras",
+      "kind": "source",
+      "bytes": 401,
+      "sha256": "30d7047c07069f8f18c4c4a3d13df5b4384e623e7caff30fc6a123af5359d058"
+    },
+    {
+      "path": "source/rasa/string.ras",
+      "kind": "source",
+      "bytes": 853,
+      "sha256": "65c564976e359fa831b7042dcd7b361b26ef2bca9b59eb47de37db49cc1cb32f"
+    },
+    {
+      "path": "source/rasa/test.ras",
+      "kind": "source",
+      "bytes": 221,
+      "sha256": "6e5bfc3331dd3e1bdbe4a6c2070ebd3e06af07ab3aa16ea2bbf5e70efa1eeaef"
+    },
+    {
+      "path": "source/rasa/test/impl.ras",
+      "kind": "source",
+      "bytes": 922,
+      "sha256": "512ae404007cc1621990ebd0f406fb906d5b455ed8651ada447af984070458e2"
+    },
+    {
+      "path": "source/rasa/test/runner.ras",
+      "kind": "source",
+      "bytes": 209,
+      "sha256": "f4886c3149e47ed67cbb2e045eb84826bfe6bdd7b780b0b9acac16b552986df7"
+    },
+    {
+      "path": "source/rasa/test/runner/impl.ras",
+      "kind": "source",
+      "bytes": 27,
+      "sha256": "0d7f2b6dca9afe1f63be2d9e30af100bd766821b1bf08e1c33907769cc12605b"
+    },
+    {
+      "path": "source/source-inventory.json",
+      "kind": "source-inventory",
+      "bytes": 2227,
+      "sha256": "3d304d3930d70aab982d4d2279ca44473206937f091433d614f401301a2bf27c"
+    }
+  ]
+}

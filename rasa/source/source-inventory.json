@@ -1,0 +1,66 @@
+{
+  "schema": "rasa.source-inventory.v0",
+  "id": "sha256:3003b58321e0fe0765ab88827e393f7aaca3f54cacd16e308075fd925f9a6a10",
+  "sources": [
+    {
+      "namespace": "rasa.array",
+      "path": "rasa/array.ras",
+      "contentId": "sha256:b114df557f83ce4c86a1587c31bfeef1deedb502598b27f573aa5ca1e4432f76"
+    },
+    {
+      "namespace": "rasa.core",
+      "path": "rasa/core.ras",
+      "contentId": "sha256:2d4b6bf04b61b6bfd92e459ffcc9a7c16105adbe630b14e8d50331db56c28085"
+    },
+    {
+      "namespace": "rasa.edn",
+      "path": "rasa/edn.ras",
+      "contentId": "sha256:477302c4bc6e0b1ca8d9f6c97d18e7d761f2049d011c56e953490478c57aa5ae"
+    },
+    {
+      "namespace": "rasa.io",
+      "path": "rasa/io.ras",
+      "contentId": "sha256:0946f8f0e70c839ba47070d6978780f92efe40c9a614a0dbe9df5bee41fe3a28"
+    },
+    {
+      "namespace": "rasa.json",
+      "path": "rasa/json.ras",
+      "contentId": "sha256:a928049ca7071f4fc2760c725b7ac4a559cea089b31c8555454c49122543ba8d"
+    },
+    {
+      "namespace": "rasa.math",
+      "path": "rasa/math.ras",
+      "contentId": "sha256:30e48f81c1c2beee251d4862b1686b946cd1d2e27f9bd48750c67c4986312c4a"
+    },
+    {
+      "namespace": "rasa.process",
+      "path": "rasa/process.ras",
+      "contentId": "sha256:30d7047c07069f8f18c4c4a3d13df5b4384e623e7caff30fc6a123af5359d058"
+    },
+    {
+      "namespace": "rasa.string",
+      "path": "rasa/string.ras",
+      "contentId": "sha256:65c564976e359fa831b7042dcd7b361b26ef2bca9b59eb47de37db49cc1cb32f"
+    },
+    {
+      "namespace": "rasa.test",
+      "path": "rasa/test.ras",
+      "contentId": "sha256:6e5bfc3331dd3e1bdbe4a6c2070ebd3e06af07ab3aa16ea2bbf5e70efa1eeaef"
+    },
+    {
+      "namespace": "rasa.test.impl",
+      "path": "rasa/test/impl.ras",
+      "contentId": "sha256:512ae404007cc1621990ebd0f406fb906d5b455ed8651ada447af984070458e2"
+    },
+    {
+      "namespace": "rasa.test.runner",
+      "path": "rasa/test/runner.ras",
+      "contentId": "sha256:f4886c3149e47ed67cbb2e045eb84826bfe6bdd7b780b0b9acac16b552986df7"
+    },
+    {
+      "namespace": "rasa.test.runner.impl",
+      "path": "rasa/test/runner/impl.ras",
+      "contentId": "sha256:0d7f2b6dca9afe1f63be2d9e30af100bd766821b1bf08e1c33907769cc12605b"
+    }
+  ]
+}

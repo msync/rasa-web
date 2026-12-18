@@ -1,0 +1,27 @@
+{
+  "schema": "rasa.browser-component-projection.v0",
+  "componentId": "sha256:d7b5320b916f74713f18b3cfd04ebd634bc036e393dc74933c41ed966cd49c40",
+  "profile": "jco-1.24.5-async-instantiation-jspi-host-exports-v4",
+  "requirements": {
+    "jspi": true
+  },
+  "entry": "guest-runtime.js",
+  "modules": [
+    {
+      "path": "guest-runtime.core.wasm",
+      "contentId": "sha256:6cdba067530917fa4cc14b2531df327ce994630f99e7bd2ca22d5c26a6a7b75e"
+    },
+    {
+      "path": "guest-runtime.core2.wasm",
+      "contentId": "sha256:a1c9d47254e5412d4c8292a8216d7da56f2fede75a5f37ee0a4f441b7b246a04"
+    },
+    {
+      "path": "guest-runtime.core3.wasm",
+      "contentId": "sha256:b5efc2c12927f58305da20bbe377feeca4bdf3c9050713600cf23eba62e76c7b"
+    },
+    {
+      "path": "guest-runtime.core4.wasm",
+      "contentId": "sha256:122b111061b29237a6a5243b106585997922b75f4d742a07f7587a3a8f2765f6"
+    }
+  ]
+}
